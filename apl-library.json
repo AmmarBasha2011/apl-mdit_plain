@@ -1,20 +1,20 @@
 {
-  "name": "mdit_plain",
-  "package": "mdit-plain",
-  "version": "1.0.0",
-  "title": "مكتبة mdit_plain — مكتبة mdit_plain للغة APL للغة APL",
-  "description": "مكتبة mdit_plain للغة APL. كلمات عربية للغة APL تلف حزمة mdit_plain.",
-  "entry": "mdit_plain_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mdit-plain"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mdit_plain"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mdit_plain"
+ "name": "mdit_plain",
+ "package": "mdit-plain",
+ "version": "1.0.0",
+ "title": "مكتبة mdit_plain للغة APL",
+ "description": "مكتبة mdit_plain للغة APL. كلمات عربية للغة APL تلف حزمة mdit_plain.",
+ "entry": "mdit_plain_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mdit-plain"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mdit_plain"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mdit_plain"
 }
